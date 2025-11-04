@@ -1,19 +1,43 @@
 import redis
 import time
-r = redis.Redis(host='10.1.68.172', port=6379, db=0)
+r = redis.Redis(host='10.1.69.134', port=6379, db=0)
 r.ping()
 
 # True
 
-# ### Inserindo Dados ###
-
-r.set('win', 'agua mode pedra dura')
-# True
+# ["👊", "", "✌"
+r.hset("669", "p1", "abobora")
+# r.hset("8888", "p2", "")
 
 while(True):
-    name = r.get('win')
-    print(name.decode())
-    time.sleep(1)
+    dados = r.hgetall("669")
+    p1 = dados["p1".encode()].decode()
+    p2 = dados["p2".encode()].decode()
+    if p1 != "" and p2 != "":
+        print(p1, p2)
+        exit()
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ### Inserindo Dados ###
+
+# r.set('win', '')
+# # True:
+
+# while(True):
+#     name = r.get('win')
+#     print(name.decode())
+#     time.sleep(1)
 
 
 # r.delete('samuel_mykey') 
