@@ -4,7 +4,8 @@ import os
 import redis
 
 # Conexão Redis
-r = redis.Redis(host='10.1.69.134', port=6379, db=0)
+r = redis.Redis(host='127.0.0.1', port=6379, db=0)
+
 
 def front(state: int, user_credits, user_j = 0, machine_j = 0):
     choi = ["👊", "🖐", "✌", "??"]

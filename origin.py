@@ -6,6 +6,9 @@ import redis
 
 r = redis.Redis(host='10.1.69.134', port=6379, db=0)
 
+
+r.hset("8888", "p1", "")
+
 def front(state: int, user_credits, user_j = 0, machine_j = 0):
     choi = ["👊", "🖐", "✌", "??"]
     user_j = choi[user_j - 1]
@@ -90,10 +93,8 @@ def generete_lost(choi = 1):
 if __name__ == '__main__':
     user_credits = 0
     while True:
+        user_j
         front(state=0, user_credits=user_credits)
-            
-    
-        int(input("Quem é você? 1/2"))
         user_credits, user_j = ui(1, user_credits)
         machi_j = randint(1, 3)
 

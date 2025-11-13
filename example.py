@@ -6,8 +6,8 @@ r.ping()
 # True
 
 # ["👊", "", "✌"
-r.hset("669", "p1", "abobora")
-# r.hset("8888", "p2", "")
+r.hset("8888", "p1", "abobora")
+r.hset("8888", "p2", "")
 
 while(True):
     dados = r.hgetall("669")
